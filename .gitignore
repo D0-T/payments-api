@@ -1,0 +1,11 @@
+# Binaries
+/bin/
+*.exe
+*.test
+*.out
+coverage.*
+
+# Local data
+*.db
+*.db-journal
+.env
